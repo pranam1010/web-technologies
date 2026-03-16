@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pranam Gowda Resume</title>
+</head>
+
+<body>
+
+<center>
+<h1>PRANAM P GOWDA</h1>
+<p>
+Mangaluru, India |
+Phone: +91 63621 73734 |
+Email: poorneshms32@gmail.com |
+<a href="https://github.com/pranam1010">GitHub</a> |
+<a href="https://linkedin.com/in/pranam-gowda-b3b980249">LinkedIn</a>
+</p>
+</center>
+
+<hr>
+
+<h2>Professional Summary</h2>
+<p>
+Information Science Engineering student with strong interest in software development,
+AI, machine learning, and computer vision. Experienced in developing AI-driven
+applications including allergen detection systems, agricultural dashboards,
+and deepfake detection models.
+</p>
+
+<hr>
+
+<h2>Skills</h2>
+
+<p><b>Programming Languages:</b> Java, Python</p>
+<p><b>Web Technologies:</b> HTML, CSS</p>
+<p><b>Databases:</b> MySQL, MongoDB</p>
+<p><b>Artificial Intelligence:</b> Computer Vision, Generative AI, RAG, Vector Databases</p>
+<p><b>Tools:</b> VS Code, Git, Excel</p>
+<p><b>Languages Spoken:</b> English, Kannada, Hindi</p>
+
+<hr>
+
+<h2>Education</h2>
+
+<p>
+<b>Sahyadri College of Engineering and Management, Mangaluru</b><br>
+B.E. in Information Science Engineering (2022–2026)<br>
+CGPA: 8.41 / 10
+</p>
+
+<p>
+<b>SDM Pre-University College, Dakshina Kannada</b><br>
+PCMC | 86.5%
+</p>
+
+<hr>
+
+<h2>Projects</h2>
+
+<h3>AI-Based Food Scanner for Allergens and Health Risks</h3>
+<p>
+Developed an AI-driven system for allergen and health-risk detection using
+barcode and image scanning. Integrated Generative AI with RAG architecture
+and vector-based similarity search to provide real-time risk alerts and
+doctor consultation suggestions.
+</p>
+
+<h3>Agriculture Management System (Full-stack Web Application)</h3>
+<p>
+Built a centralized platform for farmers and vendors with crop tracking,
+admin dashboards, weather monitoring, and automated alerts to improve
+decision-making.
+</p>
+
+<h3>Deepfake Video Detection System</h3>
+<p>
+Developed a CNN-based deepfake detection system using OpenCV and MTCNN.
+Performed frame-level preprocessing, facial feature extraction,
+and model evaluation for accurate deepfake classification.
+</p>
+
+<hr>
+
+<h2>Certifications</h2>
+
+<p>SQL and Relational Databases 101 – IBM SkillsBuild</p>
+<p>Microsoft Data Analyst Certificate – Power BI</p>
+<p>AWS Solutions Architecture Simulation</p>
+
+<hr>
+
+<h2>Portfolio</h2>
+
+<p>
+<a href="https://pranam-portofolio.netlify.app">
+pranam-portofolio.netlify.app
+</a>
+</p>
+
+</body>
+</html>
